@@ -1,32 +1,32 @@
-Date	Start	End	Item
-1/4/2027	0:00	0:00	"Research Day, Virtual"
-1/4/2027	10:30	11:00	"Welcome meeting, review of schedule and expectations"
-1/4/2027	11:00	12:00	OTC Implementation Project Team Meeting (virtual)
-1/4/2027	13:00	14:30	"Self-guided orientation to rotation at Mount Sinai Fertility, Review of resources"
-1/5/2027	0:00	0:00	"Clinic, Virtual"
-1/5/2027	7:30	16:00	Clinic (virtual)
-1/6/2027	0:00	0:00	"Procedures, In-Person DT"
-1/6/2027	7:15	12:00	Procedures (downtown)
-1/6/2027	12:00	13:00	Divisional rounds
-1/6/2027	13:00	15:00	Procedures (downtown)
-1/7/2027	0:00	0:00	"Clinic, Virtual"
-1/7/2027	8:00	16:30	Clinic (virtual)
-1/8/2027	0:00	0:00	"Cancer Survivorship + MD2, Virtual"
-1/8/2027	8:00	11:00	Cancer survivorship clinic (virtual)
-1/8/2027	11:00	12:00	MD2 Blood rounds
-1/8/2027	13:00	13:30	MD2 Blood rounds
-1/8/2027	13:00	16:00	Cancer survivorship clinic (virtual)
-1/11/2027	0:00	0:00	"Research Day, Virtual"
-1/12/2027	0:00	0:00	"Clinic + MD2, Virtual"
-1/12/2027	7:30	11:00	Clinic (virtual)
-1/12/2027	11:00	12:00	MD2 Blood rounds
-1/12/2027	13:00	13:30	MD2 Blood rounds
-1/12/2027	13:30	16:00	Clinic (virtual)
-1/13/2027	0:00	0:00	"Procedures, In-Person DT"
-1/13/2027	7:15	12:00	Procedures (downtown)
-1/13/2027	12:00	13:00	Divisional rounds
-1/13/2027	13:00	15:00	Procedures (downtown)
-1/14/2027	0:00	0:00	"Clinic, Virtual"
-1/14/2027	7:30	16:00	Clinic (virtual)
-1/15/2027	0:00	0:00	"Research day, Virtual"
-1/15/2027	16:00	16:30	Wrap-up and feedback session
+Date,Start,End,Item
+1/4/2027,0:00,0:00,"Research Day, Virtual"
+1/4/2027,10:30,11:00,"Welcome meeting, review of schedule and expectations"
+1/4/2027,11:00,12:00,OTC Implementation Project Team Meeting (virtual)
+1/4/2027,13:00,14:30,"Self-guided orientation to rotation at Mount Sinai Fertility, Review of resources"
+1/5/2027,0:00,0:00,"Clinic, Virtual"
+1/5/2027,7:30,16:00,Clinic (virtual)
+1/6/2027,0:00,0:00,"Procedures, In-Person DT"
+1/6/2027,7:15,12:00,Procedures (downtown)
+1/6/2027,12:00,13:00,Divisional rounds
+1/6/2027,13:00,15:00,Procedures (downtown)
+1/7/2027,0:00,0:00,"Clinic, Virtual"
+1/7/2027,8:00,16:30,Clinic (virtual)
+1/8/2027,0:00,0:00,"Cancer Survivorship + MD2, Virtual"
+1/8/2027,8:00,11:00,Cancer survivorship clinic (virtual)
+1/8/2027,11:00,12:00,MD2 Blood rounds
+1/8/2027,13:00,13:30,MD2 Blood rounds
+1/8/2027,13:00,16:00,Cancer survivorship clinic (virtual)
+1/11/2027,0:00,0:00,"Research Day, Virtual"
+1/12/2027,0:00,0:00,"Clinic + MD2, Virtual"
+1/12/2027,7:30,11:00,Clinic (virtual)
+1/12/2027,11:00,12:00,MD2 Blood rounds
+1/12/2027,13:00,13:30,MD2 Blood rounds
+1/12/2027,13:30,16:00,Clinic (virtual)
+1/13/2027,0:00,0:00,"Procedures, In-Person DT"
+1/13/2027,7:15,12:00,Procedures (downtown)
+1/13/2027,12:00,13:00,Divisional rounds
+1/13/2027,13:00,15:00,Procedures (downtown)
+1/14/2027,0:00,0:00,"Clinic, Virtual"
+1/14/2027,7:30,16:00,Clinic (virtual)
+1/15/2027,0:00,0:00,"Research day, Virtual"
+1/15/2027,16:00,16:30,Wrap-up and feedback session
